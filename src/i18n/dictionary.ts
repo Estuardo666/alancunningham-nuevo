@@ -207,6 +207,7 @@ export const EN: Record<string, string> = {
   "No atendemos prepagas (pero sí realizamos facturación de los tratamientos).":
     "We do not work with prepaid health plans, but we do issue invoices for treatments.",
   "Todos los derechos reservados.": "All rights reserved.",
+  "Desarrollado por": "Developed by",
   "Carillas o coronas": "Veneers or crowns",
   "Alineadores o brackets": "Aligners or braces",
   "Implantes o prótesis": "Implants or dentures",

@@ -277,6 +277,14 @@ export function SiteFooter({
           <p className="text-[16px] leading-[23.2px] tracking-[-0.24px] text-white">
             {CLINICA.titular} · M.N. 42463 · Núñez, Buenos Aires
           </p>
+          <p className="flex items-center gap-2 text-[16px] leading-[23.2px] tracking-[-0.24px] text-white">
+            <T>Desarrollado por</T> Stuart
+            <svg role="img" aria-label="Ecuador" viewBox="0 0 6 4" className="h-[14px] w-[21px] rounded-[2px]">
+              <rect width="6" height="2" fill="#FFDD00" />
+              <rect y="2" width="6" height="1" fill="#034EA2" />
+              <rect y="3" width="6" height="1" fill="#ED1C24" />
+            </svg>
+          </p>
         </div>
       </div>
     </footer>
