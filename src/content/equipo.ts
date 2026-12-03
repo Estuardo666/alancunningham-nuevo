@@ -153,7 +153,7 @@ export const EQUIPO_CARRUSEL: MiembroCarrusel[] = [
       alt: "Dr. Esp. Andrés Loyola, especialista en endodoncia y microcirugía apical",
     },
     tono: "cyan",
-    bio: "Andrés es nuestro especialista en endodoncia y microcirugía apical, además de ser docente de la Universidad de Buenos Aires.",
+    bio: "Andrés es nuestro especialista en endodoncia y está a cargo de las microcirugías apicales en el consultorio. Es docente de la Universidad de Buenos Aires.",
   },
   {
     _fuente: "real",
@@ -181,12 +181,17 @@ export const EQUIPO_CARRUSEL: MiembroCarrusel[] = [
     tono: "violeta",
     bio: "Avril es nuestra asistente dental y está a cargo de la organización y el orden de nuestra clínica.",
   },
-];
-
-/** Confirmed biography; the portrait will be supplied separately. */
-export const EQUIPO_PENDIENTE_FOTO = [
   {
+    _fuente: "real",
+    slug: "meryl-williams",
     nombre: "Dra. Meryl Williams",
-    bio: "Meryl es nuestra especialista en periodoncia y está a cargo de las cirugías periodontales. Actualmente es docente de la Universidad de Buenos Aires.",
+    especialidad: "Especialista en periodoncia",
+    etiqueta: "Periodoncia",
+    foto: {
+      src: "/team/meryl-williams.jpg",
+      alt: "Dra. Meryl Williams, especialista en periodoncia",
+    },
+    tono: "blanca",
+    bio: "Meryl es nuestra especialista en periodoncia y está a cargo del diagnóstico y las cirugías periodontales en el consultorio. Es docente de la especialidad en la Universidad de Buenos Aires.",
   },
-] as const;
+];
